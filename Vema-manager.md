@@ -1,5 +1,3 @@
-# Vema manager
-
 The vema manager provides the tools to effectively manage the solution.
 
 ## debug mode
