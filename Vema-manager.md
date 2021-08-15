@@ -26,6 +26,14 @@ This option needs a valid domain as argument.
 python -m vema -build https://prueba.es
 ```
 
+## Create routes
+
+Important! This option overwrites existing routers.
+
+```python
+python -m vema -createRouters
+```
+
 ## Create a new page
 
 You can build a new page with any name you want, remember to put an html or md extension!
